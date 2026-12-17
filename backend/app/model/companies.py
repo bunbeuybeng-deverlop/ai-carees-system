@@ -7,6 +7,7 @@ from core.db import Base
 
 def utcnow() -> datetime:
     return datetime.now(timezone.utc)
+
 class Company (Base):
     __tablename__ = "companies"
     
